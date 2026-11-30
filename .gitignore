@@ -1,0 +1,17 @@
+# Arquivos locais e credenciais
+.env
+.env.*
+!.env.example
+
+# Runtime
+logs/
+evidencias/
+*.log
+*.pid
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store
+
+# As capturas de docs/screenshots são evidências da atividade e DEVEM ser versionadas.
